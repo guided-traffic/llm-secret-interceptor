@@ -1,3 +1,11 @@
+## [1.1.14](https://github.com/guided-traffic/llm-secret-interceptor/compare/v1.1.13...v1.1.14) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/redis/go-redis/v9 to v9.24.0 ([#106](https://github.com/guided-traffic/llm-secret-interceptor/issues/106)) ([4bdb2b4](https://github.com/guided-traffic/llm-secret-interceptor/commit/4bdb2b4882a2f5ecc99ed9590e05cc9e1402c720))
+* **deps:** update module github.com/redis/go-redis/v9 to v9.24.1 ([#108](https://github.com/guided-traffic/llm-secret-interceptor/issues/108)) ([f5c0474](https://github.com/guided-traffic/llm-secret-interceptor/commit/f5c04746622791d7f3fe183a97e9a0db07a7c242))
+
 ## [1.1.13](https://github.com/guided-traffic/llm-secret-interceptor/compare/v1.1.12...v1.1.13) (2026-10-10)
 
 
