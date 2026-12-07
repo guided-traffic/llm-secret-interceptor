@@ -34,3 +34,6 @@ __debug_bin*
 # Temporary files
 *.tmp
 *.log
+
+# Node dependencies (semantic-release tooling, installed by npm ci)
+node_modules/

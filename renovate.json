@@ -4,7 +4,13 @@
     "config:base",
     ":semanticCommits"
   ],
+  "description": [
+    "constraints.npm keeps Renovate on npm 11, the npm of the Node in .nvmrc that the release-tooling and semantic-release jobs run. Unconstrained it installs the newest npm, and npm 12 up to 12.2.3 (default allow-remote=none) refuses the registry tarball of a package that declares bundleDependencies under --package-lock-only (npm/cli#9800). semantic-release 26 brings npm 12 itself, which does, so a bump PR would keep the old package-lock.json and npm ci would refuse it."
+  ],
   "labels": ["dependencies"],
+  "constraints": {
+    "npm": "^11"
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch"],

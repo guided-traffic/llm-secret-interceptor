@@ -1,4 +1,4 @@
-.PHONY: all build test clean lint fmt vet run docker-build help
+.PHONY: all build test clean lint fmt vet run docker-build help test-release-tooling
 
 # Build variables
 BINARY_NAME := llm-secret-interceptor
@@ -118,6 +118,12 @@ cyclo:
 	@echo "Checking cyclomatic complexity..."
 	@which gocyclo > /dev/null || go install github.com/fzipp/gocyclo/cmd/gocyclo@$(GOCYCLO_VERSION)
 	gocyclo -over 15 .
+
+## test-release-tooling: Verify the semantic-release dependency set renders release notes (needs node+npm)
+test-release-tooling:
+	@echo "Checking the semantic-release dependency set renders release notes..."
+	npm ci --no-audit --no-fund
+	node hack/verify-release-tooling.mjs
 
 ## clean: Clean build artifacts
 clean:
